@@ -1,0 +1,26 @@
+# OS/Editor
+.DS_Store
+Thumbs.db
+*.code-workspace
+.vscode/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data
+data/processed/**
+data/private/**
+!data/processed/.gitkeep
+
+# Jupyter
+*.nbconvert.ipynb
+
+# Power BI autorecovery
+~$*.pbix
+
+# Reports temp
+~$*.docx
+~$*.pptx
